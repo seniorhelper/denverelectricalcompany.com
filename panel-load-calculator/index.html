@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-cvlem2Rlcb+inScVb7910PMAU98gRDEfAIUVUKXOWd4=' 'sha256-w8VKECjC+mz9IiroGiXFsdrpIDIpuN5Z7EdnIgAK5Bk='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://clients.eyetoad.com; form-action 'self' https://clients.eyetoad.com; base-uri 'self'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Electrical Load Calculator for Homes, 2026 NEC</title>
+<meta name="description" content="Free electrical load calculator for an existing home. Add an EV charger, heat pump or hot tub and see if your 100, 150 or 200 amp panel has room.">
+<link rel="canonical" href="https://denverelectricalcompany.com/panel-load-calculator/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0d2836">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Denver Electrical Company Guide"><meta property="og:title" content="Electrical Load Calculator for Homes, 2026 NEC"><meta property="og:description" content="Free electrical load calculator for an existing home. Add an EV charger, heat pump or hot tub and see if your 100, 150 or 200 amp panel has room."><meta property="og:url" content="https://denverelectricalcompany.com/panel-load-calculator/"><meta property="og:image" content="https://denverelectricalcompany.com/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className="js"</script>
+<link rel="stylesheet" href="/assets/site.css?v=206658f5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://denverelectricalcompany.com/#org","name":"Eye To Ad Media","legalName":"Search Converts LLC","url":"https://www.eyetoad.com/","telephone":"+1-800-481-8638","email":"info@eyetoad.com"},{"@type":"WebSite","@id":"https://denverelectricalcompany.com/#site","name":"Denver Electrical Company Guide","url":"https://denverelectricalcompany.com/","publisher":{"@id":"https://denverelectricalcompany.com/#org"},"description":"We are a guide and referral service. We are not an electrical contractor or an electrician, and we do not perform, bid or supervise electrical work."},{"@type":"WebApplication","name":"Can my panel take one more thing?","url":"https://denverelectricalcompany.com/panel-load-calculator/","description":"Free electrical load calculator for an existing home. Add an EV charger, heat pump or hot tub and see if your 100, 150 or 200 amp panel has room.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://denverelectricalcompany.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://denverelectricalcompany.com/"},{"@type":"ListItem","position":2,"name":"Panel load checker","item":"https://denverelectricalcompany.com/panel-load-calculator/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="logo" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#ffc24d"/><path fill="#0d2836" d="M6 21 20 8l14 13h-4v12H10V21z"/><path fill="#ffc24d" d="m21.500 15-7 9h4.500l-1.500 7 8-10H20.500z"/></svg><span>Denver Electrical<br>Company Guide</span></a><button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav class="nav" id="nav" aria-label="Main"><a href="/panel-load-calculator/" aria-current="page">Panel checker</a><a href="/electrical-warning-signs/">Warning signs</a><a href="/how-to-choose-an-electrician/">Choosing one</a><a href="/denver-electrical-permits/">Permits</a><a href="/electrician-cost-denver/">Costs</a><a class="btn" href="/get-matched/">Get matched</a></nav></div></header>
+<main id="main">
+<div class="phead"><div class="wrap"><p class="crumb"><a href="/">Home</a> / Panel load checker</p><h1>Can my panel take one more thing?</h1><p class="answer">Enter what's in the house now and what you'd like to add. This electrical load calculator uses the 2026 code method for existing homes, the edition Denver enforces, and shows its working. It's a first estimate. An electrician has to confirm it.</p></div></div>
+<section><div class="wrap split">
+<form id="calc" class="card" novalidate>
+<h2>Your house now</h2>
+<div class="g2">
+<label>Finished square feet<input id="sqft" type="number" inputmode="numeric" min="300" max="12000" value="1800"></label>
+<label>Main breaker<select id="mainamps"><option value="60">60 amps</option><option value="100" selected>100 amps</option><option value="125">125 amps</option><option value="150">150 amps</option><option value="200">200 amps</option></select></label>
+<label>Kitchen and laundry circuits<input id="circ" type="number" inputmode="numeric" min="2" max="8" value="3"></label>
+<label>Code edition<select id="ed"><option value="2026" selected>2026 (Denver, Aurora and others)</option><option value="2023">2023 (Centennial and others)</option></select></label>
+</div>
+<p class="fine">Most homes have two kitchen counter circuits and one laundry circuit, so three is a fair start.</p>
+<fieldset id="have"><legend>Electric appliances you have</legend>
+<label class="chk"><input type="checkbox" value="12000" data-n="Range" checked><span>Electric range, 12 kW</span></label>
+<label class="chk"><input type="checkbox" value="5000" data-n="Dryer" checked><span>Electric dryer, 5 kW</span></label>
+<label class="chk"><input type="checkbox" value="4500" data-n="Water heater"><span>Electric water heater, 4.5 kW</span></label>
+<label class="chk"><input type="checkbox" value="1200" data-n="Dishwasher"><span>Dishwasher, 1.2 kW</span></label>
+<label class="chk"><input type="checkbox" value="3500" data-n="Central air"><span>Central air, 3.5 kW</span></label>
+</fieldset>
+<label>Anything else, in watts<input id="other" type="number" inputmode="numeric" min="0" max="60000" value="0"></label>
+<h2 class="gap">What you want to add</h2>
+<fieldset id="add"><legend class="vh">New loads</legend>
+<label class="chk"><input type="checkbox" value="7680" data-k="ev" data-n="EV charger, 32 A" checked><span>EV charger set to 32 amps</span></label>
+<label class="chk"><input type="checkbox" value="11520" data-k="ev" data-n="EV charger, 48 A"><span>EV charger set to 48 amps</span></label>
+<label class="chk"><input type="checkbox" value="5000" data-k="ac" data-n="Heat pump or AC"><span>Heat pump or central air, 5 kW</span></label>
+<label class="chk"><input type="checkbox" value="10000" data-k="heat" data-n="Electric furnace"><span>Electric furnace, 10 kW</span></label>
+<label class="chk"><input type="checkbox" value="9600" data-k="o" data-n="Hot tub"><span>Hot tub, 40 amps at 240 volts</span></label>
+<label class="chk"><input type="checkbox" value="1800" data-k="o" data-n="Walk-in tub"><span>Walk-in tub, 15 amps at 120 volts</span></label>
+<label class="chk"><input type="checkbox" value="12000" data-k="o" data-n="Electric range"><span>Switch to an electric range, 12 kW</span></label>
+</fieldset>
+<p class="fine">Sizes are common examples. The label on your own equipment always wins.</p>
+</form>
+<div class="res" aria-live="polite"><h2 id="verdict">Working it out</h2><p><output id="amps">0</output> amps of <span id="cap">100</span></p><div class="bar"><i id="fill"></i></div><p id="why" class="note"></p>
+<div class="tbl"><table><caption class="vh">How the number was worked out</caption><tbody id="work"></tbody></table></div>
+<p><a class="btn" href="/get-matched/?job=panel" id="send">Send this with a request</a></p><p class="fine-l">Nothing you type here leaves your device unless you send a request.</p></div>
+</div></section>
+<section class="mist"><div class="wrap intro"><h2>How the math works</h2>
+<p>Your house never runs everything at once, so the code doesn't add everything at full size. It counts the first 8,000 volt-amperes in full, then a share of the rest.</p>
+<div class="tbl"><table><thead><tr><th scope="col">Step</th><th scope="col">2026 edition</th><th scope="col">2023 edition</th></tr></thead><tbody>
+<tr><td>Lights and outlets</td><td>2 per square foot</td><td>3 per square foot</td></tr>
+<tr><td>Each kitchen or laundry circuit</td><td>1,500</td><td>1,500</td></tr>
+<tr><td>First 8,000</td><td>100%</td><td>100%</td></tr>
+<tr><td>Rest of what you have</td><td>40%</td><td>40%</td></tr>
+<tr><td>New EV charger</td><td>80%</td><td>Counted with the rest</td></tr>
+<tr><td>New electric furnace</td><td>80%</td><td>100%</td></tr>
+<tr><td>New heat pump or air conditioning</td><td>50%</td><td>100%</td></tr>
+<tr><td>Other new loads</td><td>50%</td><td>Counted with the rest</td></tr>
+</tbody></table></div>
+<p>Then divide by 240 volts to get amps and compare with the main breaker. The 2026 figures come from two teaching summaries of section 120.83, <a href="https://www.tsaielectro.com/nec-120-83-multifamily-existing-dwelling-load-calculation/">Tsai Electro</a> and <a href="https://www.electricallicenserenewal.com/Electrical-Continuing-Education-Courses/NEC-Content.php?sectionID=1846">Electrical License Renewal</a>. We test the checker against the worked example on the first one. Denver lists the 2026 edition on its <a href="https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Building-Codes-Policies-and-Guides">building codes page</a>. The code book and your inspector have the final word.</p>
+<div class="look"><h3>What to look for on your panel</h3><ul><li>The number on the main breaker handle: 100, 125, 150 or 200.</li><li>Open slots, or a door label that says how many circuits it was built for.</li><li>Rust, scorch marks, heat or buzzing. Those need a call no matter what the math says.</li></ul></div>
+<h3>Close to the limit?</h3><p>A new service isn't the only way out. Ask about a smaller charger setting or a load management device before you pay for a <a href="/panel-upgrade-denver/">panel upgrade</a>.</p></div></section>
+</main>
+<footer class="foot"><div class="wrap"><div class="fg">
+<div><p><strong>Denver Electrical Company Guide</strong></p><p>We are a guide and referral service. We are not an electrical contractor or an electrician, and we do not perform, bid or supervise electrical work.</p><p><a href="tel:+18004818638">1-800-481-8638</a><br><a href="mailto:info@eyetoad.com">info@eyetoad.com</a></p></div>
+<div><p><strong>By problem</strong></p><ul><li><a href="/electrical-warning-signs/">Warning signs</a></li><li><a href="/panel-upgrade-denver/">Panel upgrades</a></li><li><a href="/ev-charger-installation-denver/">EV chargers</a></li><li><a href="/walk-in-tub-hot-tub-wiring/">Tub wiring</a></li><li><a href="/old-house-wiring-denver/">Older homes</a></li><li><a href="/outlets-gfci-afci/">GFCI and AFCI</a></li></ul></div>
+<div><p><strong>Before you hire</strong></p><ul><li><a href="/denver-electrical-permits/">Permits</a></li><li><a href="/how-to-choose-an-electrician/">Choosing one</a></li><li><a href="/electrician-cost-denver/">Costs</a></li><li><a href="/panel-load-calculator/">Panel load checker</a></li></ul></div>
+<div><p><strong>About</strong></p><ul><li><a href="/how-it-works/">How it works</a></li><li><a href="/for-electricians/">For electricians</a></li><li><a href="/get-matched/">Get matched</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
+</div><p class="legal">&copy; 2026 Search Converts LLC, doing business as Eye To Ad Media, Denver, Colorado. General information, not electrical, legal or tax advice. Codes and programs change, so confirm with your city and a licensed contractor.</p></div></footer>
+<script src="/assets/common.js?v=206658f5" defer></script>
+<script src="/assets/calc.js?v=206658f5" defer></script>
+</body>
+</html>
